@@ -63,7 +63,7 @@ const FormularioVentas = ({ accion, reloadFn }: { accion: string, reloadFn: Func
 
     const fechCalculo = ()=>{
         
-        setTotal(precio * cantidad);
+        setTotal(precio*cantidad);
         
     };
    
